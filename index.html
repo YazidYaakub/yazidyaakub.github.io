@@ -75,7 +75,7 @@
         <article class="project-card">
           <div class="project-image">
             <a href="https://yazidyaakub.github.io/starrocks-seatunnel-pipeline/" target="_blank" rel="noopener noreferrer">
-              <img src="assets/screenshots/starrocks-seatunnel-pipeline.jpg" alt="Pipeline Replay showing Orders flowing from Elasticsearch into StarRocks through SeaTunnel and into Postgres through a Python cron job, with document counts and freshness for each" loading="lazy">
+              <img src="assets/screenshots/starrocks-seatunnel-pipeline.jpg" alt="Pipeline Replay: Orders flowing from Elasticsearch through SeaTunnel into Bronze, Silver and Gold layers in StarRocks for Superset, and through a Python cron job into Postgres for Metabase, with document counts and freshness for each" loading="lazy">
             </a>
           </div>
           <div class="project-content">
@@ -85,18 +85,22 @@
               </a>
             </h3>
             <p>
-              A rebuild of a real migration, on synthetic data. The same 3 million Orders flow from
+              A rebuild of a real migration, on synthetic data. The same 3 million nested Orders flow from
               Elasticsearch into Postgres through a Python cron job, and into StarRocks through
-              SeaTunnel Batches scheduled by Airflow. A recorded Run is replayed in the browser:
-              the newest Order was typically 33 s old in StarRocks and 129 s old in Postgres.
+              SeaTunnel Batches scheduled by Airflow, where dbt builds and tests Silver and Gold layers.
+              A recorded Run is replayed in the browser: the newest Order was typically 40 s old in Silver
+              and 103 s old in Postgres, and Gold answered in 80 ms what Postgres took 1.4 s to answer.
               <a href="https://yazidyaakub.github.io/starrocks-seatunnel-pipeline/" target="_blank" rel="noopener noreferrer">Watch the Replay</a>.
             </p>
             <div class="project-tags">
               <span class="tag">StarRocks</span>
               <span class="tag">SeaTunnel</span>
               <span class="tag">Airflow</span>
+              <span class="tag">dbt</span>
               <span class="tag">Elasticsearch</span>
               <span class="tag">Postgres</span>
+              <span class="tag">Superset</span>
+              <span class="tag">Metabase</span>
               <span class="tag">Docker Compose</span>
               <span class="tag">Terraform</span>
             </div>

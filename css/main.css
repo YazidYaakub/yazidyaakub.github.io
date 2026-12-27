@@ -4,14 +4,14 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212;
 }
 :root {
-  --ink: #15140f; --soft: #57554b; --line: #d9d7cf; --page: #fff;
-  --clay: #f2a68a; --sky: #a5d5f3; --leaf: #a9cf9f;
+  --ink: #1f2947; --soft: #555e78; --line: #d9dde8; --page: #fff;
+  --orange: #f78e0e; --navy: #2f3b62; --mist: #ccd5ec;
   --round: clamp(1.25rem, 3vw, 2.5rem); --gap: clamp(1.25rem, 3vw, 2.75rem);
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; accent-color: var(--ink); }
 body { margin: 0; background: var(--page); color: var(--ink); font: 400 1.0625rem/1.55 "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
-::selection { background: var(--sky); color: var(--ink); }
+::selection { background: var(--orange); color: var(--ink); }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
 .wrap { width: min(100% - 2 * clamp(1.25rem, 4vw, 4rem), 78rem); margin-inline: auto; }
 h1, h2, h3, p, dl, ol, ul { margin: 0; padding: 0; }
@@ -19,10 +19,10 @@ h1, h2, h3 { text-wrap: balance; }
 a { color: inherit; text-decoration-thickness: 1.5px; text-underline-offset: .22em; }
 a:hover { text-decoration-thickness: 3px; }
 img { display: block; max-width: 100%; height: auto; }
-.skip { position: absolute; left: -99rem; } .skip:focus { left: 1rem; top: 1rem; z-index: 2; padding: .6rem 1rem; background: var(--sky); }
+.skip { position: absolute; left: -99rem; } .skip:focus { left: 1rem; top: 1rem; z-index: 2; padding: .6rem 1rem; background: var(--orange); }
 
 .top { display: flex; justify-content: space-between; align-items: flex-start; padding-top: clamp(1.5rem, 3.5vw, 2.75rem); }
-.me { width: clamp(5.5rem, 11vw, 9rem); border-radius: 50%; border: clamp(6px, .8vw, 10px) solid var(--sky); }
+.me { width: clamp(5.5rem, 11vw, 9rem); }
 nav { display: flex; gap: clamp(1rem, 2.5vw, 2rem); font-weight: 600; }
 nav a { padding: .5rem 0; text-decoration: none; } nav a:hover { text-decoration: underline; }
 
@@ -31,7 +31,7 @@ h1 { max-width: 13em; font-size: clamp(2.35rem, 6.1vw, 5.4rem); font-weight: 800
 .hello p { max-width: 34rem; margin-top: 1.5rem; font-size: clamp(1.1rem, 1.6vw, 1.3rem); line-height: 1.45; }
 .links, .go { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin-top: 1.75rem; font-weight: 600; }
 .button { display: inline-block; padding: .8rem 1.5rem; border-radius: 3rem; background: var(--ink); color: #fff; text-decoration: none; transition: background-color .2s, color .2s, box-shadow .2s; }
-.button:hover { background: var(--sky); color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.button:hover { background: var(--orange); color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
 
 .quiet { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .panel { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); margin-bottom: var(--gap); border: 1.5px solid var(--ink); border-radius: var(--round); overflow: hidden; }
@@ -39,7 +39,8 @@ h1 { max-width: 13em; font-size: clamp(2.35rem, 6.1vw, 5.4rem); font-weight: 800
 .panel h3 { font-size: clamp(1.7rem, 3vw, 2.6rem); font-weight: 750; line-height: 1.08; letter-spacing: -.025em; }
 .words h3 + p { max-width: 34rem; margin-top: 1rem; }
 .field { position: relative; display: grid; align-items: center; padding: clamp(1rem, 2.6vw, 2.25rem); padding-bottom: 4.25rem; }
-.clay .field { background: var(--clay); } .sky .field { background: var(--sky); } .leaf .field { background: var(--leaf); }
+.orange .field { background: var(--orange); } .navy .field { background: var(--navy); } .mist .field { background: var(--mist); }
+.navy .field :focus-visible { outline-color: #fff; border-radius: 50%; }
 .flip { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } .flip .field { order: -1; }
 .wide { grid-template-columns: minmax(0, 1fr); }
 .wide .words { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 1.5rem clamp(2rem, 6vw, 6rem); }
@@ -50,11 +51,11 @@ dt { font-size: .875rem; line-height: 1.35; color: var(--soft); }
 dd { margin: 0 0 .25rem; font-size: clamp(1.25rem, 1.8vw, 1.6rem); font-weight: 750; line-height: 1.1; letter-spacing: -.02em; }
 .tools { margin-top: 1.5rem; font-size: .9375rem; line-height: 1.5; color: var(--soft); }
 
-.clip { position: relative; border-radius: clamp(.6rem, 1.2vw, 1rem); overflow: hidden; box-shadow: 0 1.2rem 2.4rem -1rem #15140f66; }
+.clip { position: relative; border-radius: clamp(.6rem, 1.2vw, 1rem); overflow: hidden; box-shadow: 0 1.2rem 2.4rem -1rem #1f294766; }
 .clip img { width: 100%; }
 .clip video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; } .clip.on video { opacity: 1; }
 .field button { position: absolute; right: clamp(1rem, 2.6vw, 2.25rem); bottom: .75rem; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: #fff; color: var(--ink); cursor: pointer; }
-.field button:hover { background: var(--ink); color: #fff; }
+.field button:hover { box-shadow: inset 0 0 0 3px var(--ink); }
 .field svg { width: 1rem; fill: currentColor; }
 
 .more { margin-top: clamp(2.5rem, 5vw, 4rem); font-size: 1.35rem; font-weight: 700; letter-spacing: -.015em; }
@@ -71,7 +72,7 @@ dd { margin: 0 0 .25rem; font-size: clamp(1.25rem, 1.8vw, 1.6rem); font-weight: 
 .used { max-width: 46rem; margin-top: 1.5rem; }
 
 .icon { display: inline-grid; place-items: center; width: 3rem; height: 3rem; border: 1.5px solid var(--ink); border-radius: 50%; transition: background-color .2s; }
-.icon:hover { background: var(--sky); } .icon svg { width: 1.25rem; fill: currentColor; }
+.icon:hover { background: var(--orange); } .icon svg { width: 1.25rem; fill: currentColor; }
 .links { column-gap: .75rem; }
 #contact { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 4fr) minmax(0, 5fr); gap: 1rem var(--gap); align-items: center; margin-top: clamp(4rem, 8vw, 6.5rem); padding: 2.5rem 0 3.5rem; border-top: 1.5px solid var(--ink); }
 #contact h2 { font-size: 1.35rem; font-weight: 700; letter-spacing: -.015em; } #contact .links { margin: 0; }

@@ -1,352 +1,157 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mohammad Yazid bin Ag Mohd Yaakub - Geospatial Data Engineer portfolio. Building production data platforms and geospatial tools.">
-  <title>Yazid Yaakub | Geospatial Data Engineer</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yazid Yaakub, data engineer</title>
+  <meta name="description" content="Yazid Yaakub is a data engineer. Three data pipelines you can watch run, his work history and how to reach him.">
+  <link rel="canonical" href="https://yazidyaakub.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yazid Yaakub, data engineer">
+  <meta property="og:description" content="Three data pipelines you can watch run.">
+  <meta property="og:url" content="https://yazidyaakub.github.io/">
+  <meta property="og:image" content="https://yazidyaakub.github.io/assets/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-  <!-- Navigation -->
-  <nav>
-    <div class="container nav-content">
-      <a href="#" class="logo">Yazid Yaakub</a>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#stack">Stack</a></li>
-        <li><a href="#pipeline">Pipeline</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
+  <a class="skip" href="#projects">Skip to the projects</a>
 
-  <!-- Hero Section -->
-  <header class="hero">
-    <div class="container">
-      <div class="hero-content">
-        <span class="hero-badge">Open to Opportunities</span>
-        <h1>
-          Mohammad Yazid<br>
-          <span class="hero-title-accent">Geospatial Data Engineer</span>
-        </h1>
-        <p class="hero-subtitle">Data Engineer / Automation Builder</p>
-        <p class="hero-location">Cyberjaya, Malaysia</p>
-        <div class="hero-links">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="mailto:yazyyazid@gmail.com" class="btn btn-secondary">Get in Touch</a>
-        </div>
-      </div>
-    </div>
+  <header class="top wrap">
+    <img class="me" src="assets/yazid.jpg" width="460" height="460" alt="Yazid, smiling, with curly hair and round glasses">
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
-  <!-- About Section -->
-  <section id="about">
-    <div class="container">
-      <div class="section-header">
-        <h2>About</h2>
+  <main>
+    <section class="hello wrap">
+      <h1>Hello, I’m Yazid, a data engineer. I build pipelines you can watch run.</h1>
+      <p>I have worked with data since 2020, first in oil and gas, then in fintech. I’m open to new data engineer roles.</p>
+      <div class="links">
+        <a class="button" href="#projects">See the projects</a>
+        <a class="icon" href="https://linkedin.com/in/yazidyaakub" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+        <a class="icon" href="https://github.com/YazidYaakub" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
       </div>
-      <div class="about-text">
-        <p>
-          Senior-leaning Data Engineer with 4+ years of experience building production data platforms 
-          across fintech and oil &amp; gas environments. I work with Python, SQL, AWS, ETL/ELT pipelines, 
-          event-driven systems, and cloud-native infrastructure.
-        </p>
-        <p>
-          I am expanding into geospatial data engineering and remote sensing by building practical 
-          tools around satellite imagery, STAC catalogs, spatial analysis, and operational geospatial 
-          dashboards.
-        </p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Featured Projects Section -->
-  <section id="projects">
-    <div class="container">
-      <div class="section-header">
-        <h2>Featured Projects</h2>
-        <p>Production-grade tools and experiments in geospatial data engineering.</p>
-      </div>
-      <div class="projects-grid">
+    <section id="projects" class="wrap" aria-labelledby="projects-title">
+      <h2 id="projects-title" class="quiet">Projects</h2>
 
-        <!-- Project: starrocks-seatunnel-pipeline -->
-        <article class="project-card">
-          <div class="project-image">
-            <a href="https://yazidyaakub.github.io/starrocks-seatunnel-pipeline/" target="_blank" rel="noopener noreferrer">
-              <img src="assets/screenshots/starrocks-seatunnel-pipeline.jpg" alt="Pipeline Replay: Orders flowing from Elasticsearch through SeaTunnel into Bronze, Silver and Gold layers in StarRocks for Superset, and through a Python cron job into Postgres for Metabase, with document counts and freshness for each" loading="lazy">
-            </a>
-          </div>
-          <div class="project-content">
-            <h3>
-              <a href="https://github.com/YazidYaakub/starrocks-seatunnel-pipeline" target="_blank" rel="noopener noreferrer">
-                starrocks-seatunnel-pipeline
-              </a>
-            </h3>
-            <p>
-              A rebuild of a real migration, on synthetic data. The same 3 million nested Orders flow from
-              Elasticsearch into Postgres through a Python cron job, and into StarRocks through
-              SeaTunnel Batches scheduled by Airflow, where dbt builds and tests Silver and Gold layers.
-              A recorded Run is replayed in the browser: the newest Order was typically 40 s old in Silver
-              and 103 s old in Postgres, and Gold answered in 80 ms what Postgres took 1.4 s to answer.
-              <a href="https://yazidyaakub.github.io/starrocks-seatunnel-pipeline/" target="_blank" rel="noopener noreferrer">Watch the Replay</a>.
-            </p>
-            <div class="project-tags">
-              <span class="tag">StarRocks</span>
-              <span class="tag">SeaTunnel</span>
-              <span class="tag">Airflow</span>
-              <span class="tag">dbt</span>
-              <span class="tag">Elasticsearch</span>
-              <span class="tag">Postgres</span>
-              <span class="tag">Superset</span>
-              <span class="tag">Metabase</span>
-              <span class="tag">Docker Compose</span>
-              <span class="tag">Terraform</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project: kelantan-flood-pipeline -->
-        <article class="project-card">
-          <div class="project-image">
-            <a href="https://yazidyaakub.github.io/kelantan-flood-pipeline/" target="_blank" rel="noopener noreferrer">
-              <img src="assets/screenshots/kelantan-flood-pipeline.jpg" alt="The pipeline in two groups, data engineering and machine learning, above a map of flood risk in northern Kelantan with the buildings at risk in each district" loading="lazy">
-            </a>
-          </div>
-          <div class="project-content">
-            <h3>
-              <a href="https://github.com/YazidYaakub/kelantan-flood-pipeline" target="_blank" rel="noopener noreferrer">
-                kelantan-flood-pipeline
-              </a>
-            </h3>
-            <p>
-              Which parts of Kelantan, Malaysia, may flood next? This data pipeline turns ten monsoons of
-              satellite radar into flood maps, matches them with rain and terrain, and publishes a new 3-day
-              flood forecast every day. It also makes a flood risk map: on three monsoons the model had never
-              seen, 30% of the land that radar can check held 83% of the flooded area. Every forecast that a satellite pass can
-              check is scored in public, good or bad.
-              <a href="https://yazidyaakub.github.io/kelantan-flood-pipeline/" target="_blank" rel="noopener noreferrer">See the map</a>.
-            </p>
-            <div class="project-tags">
-              <span class="tag">Apache Sedona</span>
-              <span class="tag">Apache Spark</span>
-              <span class="tag">PostGIS</span>
-              <span class="tag">DuckDB</span>
-              <span class="tag">Dagster</span>
-              <span class="tag">GeoParquet</span>
-              <span class="tag">scikit-learn</span>
-              <span class="tag">XGBoost</span>
-              <span class="tag">Sentinel-1</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project: databricks-brokerage-lakehouse -->
-        <article class="project-card">
-          <div class="project-image">
-            <a href="https://yazidyaakub.github.io/databricks-brokerage-lakehouse/" target="_blank" rel="noopener noreferrer">
-              <img src="assets/screenshots/databricks-brokerage-lakehouse.jpg" alt="Replay of the pipeline on 20 November: Binance trades and brokerage files land in Azure Data Lake Storage, and Apache Spark on Azure Databricks turns them into Bronze, Silver and Gold tables, with a bar for each day's trades" loading="lazy">
-            </a>
-          </div>
-          <div class="project-content">
-            <h3>
-              <a href="https://github.com/YazidYaakub/databricks-brokerage-lakehouse" target="_blank" rel="noopener noreferrer">
-                databricks-brokerage-lakehouse
-              </a>
-            </h3>
-            <p>
-              A crypto brokerage's back office, built in PySpark on Azure Databricks as a demo. It processes
-              a month of real Binance trades, 278 million of them, day by day through Bronze, Silver and Gold
-              Delta Lake tables. The brokerage's accounts, orders and bank statements are synthetic, so every
-              result can be checked: 1.26 million orders matched to the right trade, with 0 differences.
-              When a missing day of files arrives late, the affected tables correct themselves.
-              <a href="https://yazidyaakub.github.io/databricks-brokerage-lakehouse/" target="_blank" rel="noopener noreferrer">Watch the Replay</a>.
-            </p>
-            <div class="project-tags">
-              <span class="tag">Apache Spark</span>
-              <span class="tag">PySpark</span>
-              <span class="tag">Databricks</span>
-              <span class="tag">Delta Lake</span>
-              <span class="tag">Azure Data Lake</span>
-              <span class="tag">Unity Catalog</span>
-              <span class="tag">Terraform</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 1: malaysia-geo-catalog -->
-        <article class="project-card">
-          <div class="project-image">
-            <img src="assets/screenshots/malaysia-geo-catalog.png" alt="Malaysia Geo Catalog interface showing an interactive map of Malaysia with state-level data filtering and 7776 Sentinel-2 scenes available" loading="lazy">
-          </div>
-          <div class="project-content">
-            <h3>
-              <a href="https://github.com/YazidYaakub/malaysia-geo-catalog" target="_blank" rel="noopener noreferrer">
-                malaysia-geo-catalog
-              </a>
-            </h3>
-            <p>
-              A static geospatial data catalog for exploring Sentinel-2 L2A scenes over Malaysia. 
-              It uses Microsoft Planetary Computer STAC data, Python preprocessing, GeoParquet artifacts, 
-              MapLibre rendering, state-level filtering, cloud/date filters, MGRS tile extraction, 
-              and a dark operational UI.
-            </p>
-            <div class="project-tags">
-              <span class="tag">STAC</span>
-              <span class="tag">Sentinel-2</span>
-              <span class="tag">MapLibre</span>
-              <span class="tag">GeoPandas</span>
-              <span class="tag">GeoParquet</span>
-              <span class="tag">Python</span>
-              <span class="tag">Static Web</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 2: ai-agent-for-eo-data -->
-        <article class="project-card">
-          <div class="project-image project-image-placeholder-bg">
-            <div class="project-image-icon">🤖</div>
-            <div class="project-image-subtitle">AI Earth Observation</div>
-          </div>
-          <div class="project-content">
-            <h3>
-              <a href="https://github.com/YazidYaakub/ai-agent-for-eo-data" target="_blank" rel="noopener noreferrer">
-                ai-agent-for-eo-data
-              </a>
-            </h3>
-            <p>
-              An AI-powered Earth observation assistant for querying and analyzing satellite imagery 
-              through natural language. It integrates the OpenAI Agents SDK with Planet APIs to search, 
-              download, visualize, and analyze imagery, including RGB rendering and vegetation indices 
-              such as NDVI and NDRE.
-            </p>
-            <div class="project-tags">
-              <span class="tag">Python</span>
-              <span class="tag">OpenAI Agents SDK</span>
-              <span class="tag">Planet SDK</span>
-              <span class="tag">Rasterio</span>
-              <span class="tag">Streamlit</span>
-              <span class="tag">GeoJSON</span>
-              <span class="tag">Remote Sensing</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 3: malaysia-air-pollution-wealth -->
-        <article class="project-card">
-          <div class="project-image project-image-placeholder-bg">
-            <div class="project-image-icon">📊</div>
-            <div class="project-image-subtitle">Spatial Analysis</div>
-          </div>
-          <div class="project-content">
-            <h3>
-              <a href="https://github.com/YazidYaakub/malaysia-air-pollution-wealth" target="_blank" rel="noopener noreferrer">
-                malaysia-air-pollution-wealth
-              </a>
-            </h3>
-            <p>
-              A geospatial analysis of PM2.5 pollution exposure and wealth patterns across Malaysia 
-              using satellite-derived pollution data and Meta Relative Wealth Index data. The project 
-              uses spatial matching and interactive visualizations to explore environmental inequality.
-            </p>
-            <div class="project-tags">
-              <span class="tag">Python</span>
-              <span class="tag">Pandas</span>
-              <span class="tag">Xarray</span>
-              <span class="tag">SciPy</span>
-              <span class="tag">Plotly</span>
-              <span class="tag">Leaflet</span>
-              <span class="tag">Spatial Analysis</span>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Technical Stack Section -->
-  <section id="stack">
-    <div class="container">
-      <div class="section-header">
-        <h2>Technical Stack</h2>
-        <p>Tools and technologies I use to build data and geospatial systems.</p>
-      </div>
-      <div class="tech-grid">
-        <div class="tech-item">Python</div>
-        <div class="tech-item">SQL</div>
-        <div class="tech-item">AWS Lambda</div>
-        <div class="tech-item">AWS Batch</div>
-        <div class="tech-item">AWS S3</div>
-        <div class="tech-item">AWS SQS</div>
-        <div class="tech-item">AWS SNS</div>
-        <div class="tech-item">CloudFormation</div>
-        <div class="tech-item">Docker</div>
-        <div class="tech-item">Kubernetes</div>
-        <div class="tech-item">Airflow</div>
-        <div class="tech-item">PostgreSQL</div>
-        <div class="tech-item">Elasticsearch</div>
-        <div class="tech-item">StarRocks</div>
-        <div class="tech-item">GeoPandas</div>
-        <div class="tech-item">Rasterio</div>
-        <div class="tech-item">Xarray</div>
-        <div class="tech-item">STAC</div>
-        <div class="tech-item">MapLibre</div>
-        <div class="tech-item">Leaflet</div>
-        <div class="tech-item">Plotly</div>
-        <div class="tech-item">Streamlit</div>
-        <div class="tech-item">OpenAI Agents SDK</div>
-        <div class="tech-item">Planet SDK</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Future Pipeline Section -->
-  <section id="pipeline">
-    <div class="container">
-      <div class="section-header">
-        <h2>Future Project Pipeline</h2>
-        <p>Upcoming work and areas of exploration.</p>
-      </div>
-      <ul class="pipeline-list">
-        <li>SAR flood monitoring for Malaysia</li>
-        <li>DuckDB / GeoParquet / PMTiles browser demos</li>
-        <li>Remote sensing data pipelines</li>
-        <li>Geospatial data APIs</li>
-        <li>Climate and environmental risk analytics</li>
-      </ul>
-      <p style="margin-top: 2rem; color: var(--text-muted); font-size: 0.9rem;">
-        <em>Have an idea or collaboration in mind? Reach out—I am always looking for interesting geospatial problems to solve.</em>
-      </p>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact" class="contact-section">
-    <div class="container">
-      <div class="contact-content">
-        <h2>Let's Connect</h2>
-        <p>
-          I am open to new opportunities, collaborations, and interesting geospatial challenges. 
-          Whether you have a project in mind or just want to talk data engineering, get in touch.
-        </p>
-        <a href="mailto:yazyyazid@gmail.com" class="contact-email">yazyyazid@gmail.com</a>
-        <div class="social-links">
-          <a href="https://linkedin.com/in/yazidyaakub" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">in</a>
-          <a href="https://github.com/YazidYaakub" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">gh</a>
+      <article class="panel clay">
+        <div class="words">
+          <h3>Moving orders into StarRocks</h3>
+          <p>A rebuild of a real migration, on made-up data. The same orders go through an older Python job into Postgres, and through a newer pipeline into StarRocks, so you can see the difference.</p>
+          <dl>
+            <div><dt>orders at the start</dt><dd>3 million</dd></div>
+            <div><dt>typical delay, against 103 s in Postgres</dt><dd>40 s</dd></div>
+            <div><dt>for one dashboard question, against 1.4 s in Postgres</dt><dd>80 ms</dd></div>
+          </dl>
+          <p class="tools">Airflow, SeaTunnel, StarRocks, dbt, Elasticsearch, Postgres, Superset, Metabase, Terraform</p>
+          <p class="go"><a class="button" href="https://yazidyaakub.github.io/starrocks-seatunnel-pipeline/">Watch the run</a> <a href="https://github.com/YazidYaakub/starrocks-seatunnel-pipeline">Code</a></p>
         </div>
-      </div>
-    </div>
-  </section>
+        <div class="field">
+          <div class="clip" data-clip="starrocks">
+            <picture>
+              <source media="(max-width: 700px)" srcset="assets/projects/starrocks-phone.jpg" width="720" height="1206">
+              <img src="assets/projects/starrocks.jpg" width="1280" height="800" alt="Recorded run: orders move from Elasticsearch through SeaTunnel into Bronze, Silver and Gold tables, and through a Python cron job into Postgres, with the delay of each">
+            </picture>
+          </div>
+        </div>
+      </article>
 
-  <!-- Footer -->
-  <footer>
-    <div class="container">
-      <p>&copy; 2026 Mohammad Yazid bin Ag Mohd Yaakub. Built with HTML &amp; CSS.</p>
-    </div>
-  </footer>
+      <article class="panel sky wide">
+        <div class="field">
+          <div class="clip" data-clip="kelantan">
+            <picture>
+              <source media="(max-width: 700px)" srcset="assets/projects/kelantan-phone.jpg" width="720" height="1204">
+              <img src="assets/projects/kelantan.jpg" width="1600" height="806" alt="Map of the flood of 29 November 2024 in northern Kelantan: 21,270 hectares flooded and 5,334 buildings reached, by district" loading="lazy">
+            </picture>
+          </div>
+        </div>
+        <div class="words">
+          <div>
+            <h3>Mapping floods in Kelantan</h3>
+            <p>It runs by itself every day. It looks for new satellite radar images, maps the water, counts the buildings and roads near it, and makes a three-day flood forecast. The forecast is an experiment, and the page shows how often it is wrong.</p>
+            <p class="go"><a class="button" href="https://yazidyaakub.github.io/kelantan-flood-pipeline/">See today’s run</a> <a href="https://github.com/YazidYaakub/kelantan-flood-pipeline">Code</a></p>
+          </div>
+          <div>
+            <dl>
+              <div><dt>data sources on one 10-metre grid</dt><dd>9</dd></div>
+              <div><dt>flood seasons, 2017 to 2026</dt><dd>10</dd></div>
+              <div><dt>satellite passes mapped</dt><dd>220+</dd></div>
+            </dl>
+            <p class="tools">Dagster, Apache Spark, Apache Sedona, PostGIS, DuckDB, GeoParquet, scikit-learn, XGBoost, GitHub Actions</p>
+          </div>
+        </div>
+      </article>
 
+      <article class="panel leaf flip">
+        <div class="words">
+          <h3>A crypto broker’s records on Databricks</h3>
+          <p>A demo of a brokerage’s back office. It takes a month of real Binance trades day by day, and matches made-up customer orders to them. Because the customers are made up, the right answers are known and every table can be checked.</p>
+          <dl>
+            <div><dt>real trades</dt><dd>278 million</dd></div>
+            <div><dt>orders matched to a trade</dt><dd>1.26 million</dd></div>
+            <div><dt>differences from the known answers</dt><dd>0</dd></div>
+          </dl>
+          <p class="tools">PySpark, Azure Databricks, Delta Lake, Unity Catalog, Azure Data Lake, Terraform</p>
+          <p class="go"><a class="button" href="https://yazidyaakub.github.io/databricks-brokerage-lakehouse/">Watch the run</a> <a href="https://github.com/YazidYaakub/databricks-brokerage-lakehouse">Code</a></p>
+        </div>
+        <div class="field">
+          <div class="clip" data-clip="databricks">
+            <picture>
+              <source media="(max-width: 700px)" srcset="assets/projects/databricks-phone.jpg" width="720" height="1420">
+              <img src="assets/projects/databricks.jpg" width="1280" height="874" alt="Recorded run: trades and brokerage files land in Azure Data Lake Storage and move through Bronze, Silver and Gold tables, with a bar for each day of the month" loading="lazy">
+            </picture>
+          </div>
+        </div>
+      </article>
+
+      <h3 class="more">Smaller projects</h3>
+      <ul class="small">
+        <li><a href="https://github.com/YazidYaakub/malaysia-geo-catalog">Malaysia Geo Catalog</a><span>A map for finding Sentinel-2 satellite images of Malaysia by state, date and cloud cover.</span></li>
+        <li><a href="https://github.com/YazidYaakub/ai-agent-for-eo-data">AI agent for satellite images</a><span>Ask for an image in plain words, and it searches, downloads and draws it.</span></li>
+        <li><a href="https://github.com/YazidYaakub/malaysia-air-pollution-wealth">Air pollution and wealth in Malaysia</a><span>A student project that compares fine dust with wealth in 18,147 places.</span></li>
+      </ul>
+    </section>
+
+    <section id="experience" class="wrap" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <ol class="jobs">
+        <li>
+          <p class="when">Jul 2026 to now</p>
+          <div><h3>Scicom</h3><p class="role">Specialist, Generative AI Engineering &amp; Development</p></div>
+          <p>I build the data and API services behind AI customer support.</p>
+        </li>
+        <li>
+          <p class="when">Sep 2024 to Jul 2026</p>
+          <div><h3>Wahed Invest</h3><p class="role">Data Engineer</p></div>
+          <p>I led the move from older ETL jobs to a data platform on Kubernetes, and kept its pipelines running.</p>
+        </li>
+        <li>
+          <p class="when">Dec 2020 to Sep 2024</p>
+          <div><h3>Kotak Sakti</h3><p class="role">Data Engineer</p></div>
+          <p>I turned scanned oil-well reports into clean datasets, and collected outside data for analysis.</p>
+        </li>
+      </ol>
+      <p class="used"><strong>Tools I have used at work:</strong> Python, SQL, Go, Airflow, SeaTunnel, StarRocks, Elasticsearch, PostgreSQL, AWS, Kubernetes, Docker, FastAPI and Superset.</p>
+    </section>
+
+    <section id="contact" class="wrap" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p><a href="mailto:yazyyazid@gmail.com">yazyyazid@gmail.com</a><br>Based in Malaysia (UTC+8)</p>
+      <div class="links"><a class="icon" href="https://linkedin.com/in/yazidyaakub" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a class="icon" href="https://github.com/YazidYaakub" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></div>
+    </section>
+  </main>
+
+  <script src="js/clips.js" defer></script>
 </body>
 </html>

@@ -67,8 +67,8 @@ dd { margin: 0 0 .25rem; font-size: clamp(1.25rem, 1.8vw, 1.6rem); font-weight: 
 .small p { max-width: 36rem; margin-top: .35rem; }
 .small .code { font-size: 1.0625rem; font-weight: 400; letter-spacing: 0; }
 
-#experience { padding-top: clamp(4.5rem, 10vw, 8rem); }
-#experience h2 { font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 800; line-height: 1.05; letter-spacing: -.035em; }
+#experience, #education { padding-top: clamp(4.5rem, 10vw, 8rem); }
+#experience h2, #education h2 { font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 800; line-height: 1.05; letter-spacing: -.035em; }
 .jobs { margin-top: 2rem; list-style: none; }
 .jobs li { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 4fr) minmax(0, 5fr); gap: .5rem var(--gap); padding: 1.5rem 0; border-top: 1px solid var(--line); }
 .jobs h3 { font-size: 1.35rem; font-weight: 700; line-height: 1.25; letter-spacing: -.015em; }
